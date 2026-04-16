@@ -1,0 +1,8 @@
+#cloud-config
+users:
+  - name: user
+    groups: sudo
+    shell: /bin/bash
+    sudo: ["ALL=(ALL) NOPASSWD:ALL"]
+    ssh_authorized_keys:
+      - ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDOZXuZW9xkUKoVgStnEs/L3O2WIF9JO724lXjpefRuvjJZO/Bd8WKkMAhvNRcXapmj7ZzW0x0dp4iPJr4VlzflLq6ZQMEg6YBD+kdVgMPo5OcDNTU0aVp5AKs/IS+LtBSzKRCB2d98rx+SJsQcVmjRU1ExNgDNrNgbs9f9XiyoTND7fttcfxuF1yUVyJvwYx44DkrE9WMam61GhqGZNSN39wddmAPr897OD5aXZOIz4rZkxrdmBvwT6tnp9qD/xyJ7m8LYwsXreNsDMHAvRJofQ8JQLvADHAF2bB9i2PI4SlBez2//JZqbzDzGN7JRZv6qSTHGKsLOMPWm+bgiHun+0tm58YXt7iYhTlu3murmY/VLqwztZbCSB+1L8lsujWsB2Z0B/LEsnJzhTa7i/0wX1+mVVIMCqh8tGBrJ1KXo3EyCmnFBJILJwFHSatAen+bR0t8+0CXpinsdGo40UgM7G4UBOQRuv+JbHBfertftFG/aLQo7MNRzorQf5RlP0Vk1P9XE/G6QSg2IjcwVfTnH7TcbAPu1pAVG/PdN2RRyw2mYFI7GHe0ciDFrRwDkW1yZW54xQzBkpytv4eDVkcPKC/EGif+vwWafsxNgwRvzNji+Lx6Bjy5Tp7xHceX3XXI6GeItiBu25SD3OwWRDp1odG/+dzBvgvi3cBz2RZEOcQ== ilya@ilya-LinuxPC
